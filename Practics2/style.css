@@ -1,0 +1,99 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'helvetica neue';
+}
+
+html, body {
+    height: 100%;
+    width: 100%;
+}
+
+main{
+    height: 100%;
+    width: 100%;
+    /* background-color: lightblue; */
+    display: grid;
+    
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows:1fr 5fr 4fr;
+    grid-template-areas: "header header header"
+    "hero-div hero-div hero-div"
+    "bottom-left bottom-center bottom-right";
+    gap:10px;
+    padding: 10px;
+   
+    
+}
+
+header{
+    background-color: crimson;
+    grid-area: header;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+   
+   
+}
+
+
+.hero-div{
+    background-color: lightgreen;
+    grid-area: hero-div;
+     border-radius: 10px;
+}
+.bottom-left{
+    background-color: rgb(190, 228, 228);
+    grid-area: bottom-left;
+    border-radius: 10px;
+}
+.bottom-center{
+    background-color: lightcoral;
+    grid-area: bottom-center;
+     border-radius: 10px;
+}
+.bottom-right{
+    background-color: lightpink;
+    grid-area: bottom-right;
+     border-radius: 10px;
+}
+.top-corner{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding:5px ;
+
+}
+.top-corner h1{
+    font-size:15px;
+    padding: 10px;
+}
+input{
+    width: 40vw;
+    height: 5vh;
+    border-radius: 10px;
+    border: 2px solid transparent;
+    
+}
+
+input::placeholder{
+     font-size: 14px;
+    position: absolute;
+    left: 10px;
+    font-weight: 400;
+    font-family: Arial, sans-serif;
+    opacity: 0.4;
+   
+}
+.top-center{
+    position: relative;
+    overflow: hidden;
+}
+.top-center i{
+    position: absolute;
+    top:5px;
+    right: 10px;
+    
+}
